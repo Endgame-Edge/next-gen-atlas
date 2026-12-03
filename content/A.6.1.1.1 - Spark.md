@@ -13632,6 +13632,146 @@ A revoker may call `removeActor(actor)` on an Administered Agent without a spell
 
 A Spark spell may zero an affected rate limit or call `removeIntegrations` on the Spark Savings USDT Diamond PAU Controller.
 
+###### A.6.1.1.1.3.5.4.1.2 - Spark Savings USDC Diamond PAU [Core]  <!-- UUID: d0108362-f6c9-4920-8f98-6a4558d25e85 -->
+
+The documents herein specify the Spark Savings USDC Diamond PAU on Ethereum Mainnet. This Diamond PAU manages assets of Spark Savings USDC on X Layer.
+
+###### A.6.1.1.1.3.5.4.1.2.1 - Contract Addresses [Core]  <!-- UUID: 89d0e4af-d16c-48bb-8c1a-a56041fb22e8 -->
+
+The documents herein define the addresses of the Ethereum Spark Savings USDC Diamond PAU contracts.
+
+###### A.6.1.1.1.3.5.4.1.2.1.1 - Controller Contract [Core]  <!-- UUID: cb94d2bb-34d7-4a38-bdee-a11528e7c9a9 -->
+
+`0x4623cdEf0FB92499fd20f710318Cf17B8a7EB6bC`
+
+###### A.6.1.1.1.3.5.4.1.2.1.2 - ALM Proxy Contract [Core]  <!-- UUID: 9d5557c2-f33c-4993-bb44-8c0291633252 -->
+
+`0x8D719A830b00e5571db00D173505CD56c0Ec224a`
+
+###### A.6.1.1.1.3.5.4.1.2.1.3 - AccessControls Contract [Core]  <!-- UUID: 973fd16b-4288-402b-81aa-a0b432991658 -->
+
+`0x36F61446638BE126a189689552f38159d30f95ef`
+
+###### A.6.1.1.1.3.5.4.1.2.1.4 - RateLimits Contract [Core]  <!-- UUID: eb37f5f7-05e3-413d-9713-57328bdd646b -->
+
+`0x222712581c3631DDF938f98Dab29a6D098ec6829`
+
+###### A.6.1.1.1.3.5.4.1.2.1.5 - Spark Vaults Administered Agent Contract [Core]  <!-- UUID: ee8c4550-46f5-4430-8480-4b6b7a42b7a1 -->
+
+`0xD30faA074D023af8525750561beC2Aa181562866`
+
+###### A.6.1.1.1.3.5.4.1.2.1.6 - Spark Beacon Contract [Core]  <!-- UUID: 19f79b19-660a-423d-94fd-93c256676f80 -->
+
+`0xd47230358AB6c52A0a988150Ac4Ab888FE8B7786`
+
+###### A.6.1.1.1.3.5.4.1.2.2 - Roles and Permissions [Core]  <!-- UUID: 2782fde3-99af-4dc5-b22a-5c9f31e70def -->
+
+The documents herein define the Ethereum Spark Savings USDC Diamond PAU roles and permissions.
+
+###### A.6.1.1.1.3.5.4.1.2.2.1 - Diamond PAU Roles [Core]  <!-- UUID: 8281927c-c32c-41e9-a459-d67c24c56d4e -->
+
+The Spark SubProxy (`0x3300f198988e4C9C63F75dF86De36421f06af8c4`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Spark Beacon and the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The Spark Vaults Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls`.
+
+###### A.6.1.1.1.3.5.4.1.2.2.2 - Spark Vaults Administered Agent Roles [Core]  <!-- UUID: 78d8d260-c1ec-410e-8613-f941098074a0 -->
+
+The Spark Vaults Administered Agent's roles are:
+
+- Admin: Spark SubProxy (`0x3300f198988e4C9C63F75dF86De36421f06af8c4`).
+- Actors: ALM Relayer Multisig (`0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB`) and Spark planner hot wallet (`0x062cE42caE04c51D04E77e3D64cc8953a2296FfE`).
+- Revoker: ALM Freezer Multisig (`0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431`).
+- Grantor: PAU Grantor Multisig (`0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514`).
+
+###### A.6.1.1.1.3.5.4.1.2.3 - Diamond PAU Controller Functions [Core]  <!-- UUID: 19dcfad0-6e61-48de-bb04-d432d5315752 -->
+
+The Facets used by the Spark Savings USDC Diamond PAU on Ethereum Mainnet are specified in the documents herein. The Controller obtains these integrations from the Ethereum Spark Beacon.
+
+###### A.6.1.1.1.3.5.4.1.2.3.1 - CCTP Facet [Core]  <!-- UUID: 8dfc18f3-742d-4d43-83f2-96e845a887da -->
+
+The Spark Savings USDC Diamond PAU uses the CCTP Facet (`CCTP_FACET`) to bridge USDC cross-chain through Circle's Cross-Chain Transfer Protocol (CCTP), as specified in [A.2.2.10.1.1.1.2.3.1.2.3 - CCTP Facet](ce25217f-c37d-4415-b0d6-adecab3c7855).
+
+###### A.6.1.1.1.3.5.4.1.2.3.2 - ERC-4626 Facet [Core]  <!-- UUID: 013fb1e8-4461-41e8-93d4-6827caa8d3d2 -->
+
+The Spark Savings USDC Diamond PAU uses the ERC-4626 Facet (`ERC4626_FACET`) to deposit USDC into legacy sUSDC and withdraw USDC from sUSDC, as specified in [A.2.2.10.1.1.1.2.3.1.2.7 - ERC-4626 Facet](05f5d939-712b-4204-8f77-4ef5ea598dcc).
+
+###### A.6.1.1.1.3.5.4.1.2.4 - Rate Limit IDs [Core]  <!-- UUID: 98995089-740f-45a4-8f36-1319a130869c -->
+
+The rate limit IDs for the Ethereum Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.1.2.4.1 - Aggregate CCTP Rate Limit ID [Core]  <!-- UUID: edf0f4fc-389e-4f4d-8c14-2b6ecd828025 -->
+
+The Aggregate CCTP RateLimitID (`cctp_toCCTPRateLimitKey()`) is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+
+###### A.6.1.1.1.3.5.4.1.2.4.2 - CCTP To X Layer Rate Limit ID [Core]  <!-- UUID: 3b8c377a-9c61-486a-8d0f-bd22b17905f4 -->
+
+The CCTP To X Layer RateLimitID (`cctp_getToDomainRateLimitKey(37)`, Circle domain 37) is: `0xc1aa7439efd4b479c0845ec30146acf8282c97f6d88575fc8f7b72edfecfb0b4`.
+
+###### A.6.1.1.1.3.5.4.1.2.4.3 - sUSDC Deposit Rate Limit ID [Core]  <!-- UUID: 1275f298-a76e-4c4a-a283-4a30318a21b4 -->
+
+The sUSDC Deposit RateLimitID is: `0xa5318dc773d015a5a65e4f9bf13dd88f891d23b518a25e89dc338d35d68f1557`
+
+###### A.6.1.1.1.3.5.4.1.2.4.4 - sUSDC Withdrawal Rate Limit ID [Core]  <!-- UUID: af1e969d-def4-45fe-b54d-872e61de565f -->
+
+The sUSDC Withdrawal RateLimitID is: `0x872f06ba3937e7202a882fa753446391990b0e740af368e0800e999be4771599`
+
+###### A.6.1.1.1.3.5.4.1.2.5 - Rate Limits [Core]  <!-- UUID: f897b6e1-e17b-4f96-b163-aca93b488dab -->
+
+The rate limits for the Ethereum Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.1.2.5.1 - Aggregate CCTP Limit [Core]  <!-- UUID: e8312890-c8ba-43a7-92ac-50e09a2aa751 -->
+
+The aggregate CCTP limit is specified in the document herein.
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.1.2.5.2 - CCTP To X Layer Limit [Core]  <!-- UUID: 0d97118a-e3e6-477a-a753-34de2cad5d34 -->
+
+The maximum amount of USDC that can be bridged from the Ethereum Spark Savings USDC Diamond PAU ALM Proxy to the X Layer Spark Savings USDC Diamond PAU ALM Proxy through CCTP v2 is specified in the document herein.
+
+- `maxAmount`: 10,000,000 USDC
+- `slope`: 250,000,000 USDC per day
+
+###### A.6.1.1.1.3.5.4.1.2.5.3 - sUSDC Deposit Rate Limit [Core]  <!-- UUID: 0994224d-171f-463d-99f7-7db0abded6bc -->
+
+The sUSDC Deposit rate limit parameters are:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.1.2.5.4 - sUSDC Withdrawal Rate Limit [Core]  <!-- UUID: 165d43d6-8c1a-47fa-a20d-cd0e9bf7f1d1 -->
+
+The sUSDC Withdrawal rate limit parameters are:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.1.2.6 - Operational Configuration [Core]  <!-- UUID: d4f0f031-3ac4-4b68-9f77-d1ba436540a6 -->
+
+The documents herein specify the backing, CCTP route and monitoring of the Ethereum Spark Savings USDC Diamond PAU.
+
+###### A.6.1.1.1.3.5.4.1.2.6.1 - sUSDC Backing [Core]  <!-- UUID: 5ce38768-0419-444d-8956-b172c35101de -->
+
+The Diamond PAU deposits USDC received from the X Layer Spark Savings USDC Diamond PAU into legacy sUSDC (`0xBc65ad17c5C0a2A4D159fa5a503f4992c7B545FE`). To replenish vault liquidity on X Layer, it withdraws USDC from sUSDC and returns the USDC through CCTP v2.
+
+###### A.6.1.1.1.3.5.4.1.2.6.2 - Max Exchange Rate [Core]  <!-- UUID: a9d3b48d-7f64-47cf-8077-b34110131906 -->
+
+The ERC-4626 Facet requires a `maxExchangeRate` to be set for deposits into sUSDC. The following ensures 1 sUSDC share can represent at most 10 USDC:
+
+- `erc4626_setMaxExchangeRate(sUSDC, 1e18, 10e6)`
+
+###### A.6.1.1.1.3.5.4.1.2.6.3 - CCTP Domain Parameters [Core]  <!-- UUID: da586a72-777f-4ab5-b2db-40b97e353fbb -->
+
+The CCTP domain parameters for transfers from the Ethereum Spark Savings USDC Diamond PAU to X Layer are:
+
+- Destination domain: `37` (X Layer).
+- Mint recipient: X Layer Spark Savings USDC Diamond PAU ALM Proxy (`0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667`), encoded as `bytes32(uint256(uint160(recipient)))`.
+- Both fee caps: `0`.
+
+###### A.6.1.1.1.3.5.4.1.2.6.4 - Monitoring [Core]  <!-- UUID: 6bbc43ee-ea12-4791-9281-00af28021875 -->
+
+Phoenix Labs monitors sUSDC deposits and withdrawals, CCTP transfers and role changes on the Diamond PAU and Spark Vaults Administered Agent. CCTP transfers to X Layer are checked to confirm receipt by the X Layer Spark Savings USDC Diamond PAU ALM Proxy.
+
+###### A.6.1.1.1.3.5.4.1.2.7 - Emergency Protocol [Core]  <!-- UUID: b6f36abf-cc63-422b-91d7-efb467f2855a -->
+
+A revoker may call `removeActor(actor)` on the Spark Vaults Administered Agent without a spell or delay. Removing an actor revokes its ability to submit operations through the Spark Vaults Administered Agent. Removing all actors stops Diamond PAU operations through the Spark Vaults Administered Agent.
+
 ##### A.6.1.1.1.3.5.4.2 - Arbitrum [Core]  <!-- UUID: 17aba051-2fff-4f5f-a200-f8e86c57c213 -->
 
 The documents herein specify the Spark Savings Diamond PAUs on Arbitrum.
@@ -13816,6 +13956,120 @@ The Spark Savings USDG Diamond PAU holds X Layer USDG only. USDG moves only betw
 ###### A.6.1.1.1.3.5.4.3.1.5 - Emergency Protocol [Core]  <!-- UUID: ee7a68b6-3d16-4def-9cf9-e33ea6377783 -->
 
 A revoker may call `removeActor(actor)` on the spUSDC PAU Administered Agent. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both.
+
+###### A.6.1.1.1.3.5.4.3.2 - Spark Savings USDC Diamond PAU [Core]  <!-- UUID: 4fdd5e98-e597-4b65-acbe-e8357d6ccf2c -->
+
+The documents herein specify the Spark Savings USDC Diamond PAU on X Layer.
+
+###### A.6.1.1.1.3.5.4.3.2.1 - Contract Addresses [Core]  <!-- UUID: 00038b0c-505f-4f09-81d7-6b26e3188982 -->
+
+The documents herein define the addresses of the X Layer Spark Savings USDC Diamond PAU contracts.
+
+###### A.6.1.1.1.3.5.4.3.2.1.1 - Controller Contract [Core]  <!-- UUID: e16722df-5e08-4c5a-87d7-449c2d1921d9 -->
+
+`0x8d19d306cA6075f74B26B150383379aedB0250f6`
+
+###### A.6.1.1.1.3.5.4.3.2.1.2 - ALM Proxy Contract [Core]  <!-- UUID: f6cd8c76-9b91-4e17-a4be-2abebe1d484c -->
+
+`0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667`
+
+###### A.6.1.1.1.3.5.4.3.2.1.3 - AccessControls Contract [Core]  <!-- UUID: 80c948b0-65dc-4ec4-9689-5832ea8af970 -->
+
+`0x30271Ae5d90B34f0f8BAA840AaE63a7DBF347e84`
+
+###### A.6.1.1.1.3.5.4.3.2.1.4 - RateLimits Contract [Core]  <!-- UUID: 63f903ae-f6e4-4c95-b6d3-7217a6026e76 -->
+
+`0xBC3Ea763532aA0dec71449414b85ca66c6dD63e2`
+
+###### A.6.1.1.1.3.5.4.3.2.1.5 - Spark Vaults Administered Agent Contract [Core]  <!-- UUID: 87bf4ffb-c83b-44fd-838e-07f3c99d2301 -->
+
+`0x79b4055Eda153f739B5EA63C9B647c1a095059f5`
+
+###### A.6.1.1.1.3.5.4.3.2.1.6 - Spark Beacon Contract [Core]  <!-- UUID: f89ac5db-4f2a-4bac-ba1f-d90766f32ada -->
+
+`0x5612697F3F8c393A860ac0C9cf5b315c248cB0a0`
+
+###### A.6.1.1.1.3.5.4.3.2.2 - Roles and Permissions [Core]  <!-- UUID: 58ad4d8a-e9fb-4f58-b2ee-ca3f0e41eeb9 -->
+
+The documents herein define the X Layer Spark Savings USDC Diamond PAU roles and permissions.
+
+###### A.6.1.1.1.3.5.4.3.2.2.1 - Diamond PAU Roles [Core]  <!-- UUID: ee36c126-558b-4571-ac52-09db30d45568 -->
+
+The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Spark Beacon and the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The Spark Vaults Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls`.
+
+###### A.6.1.1.1.3.5.4.3.2.2.2 - Spark Vaults Administered Agent Roles [Core]  <!-- UUID: d861d062-aa11-4325-a73b-8470224d4b4b -->
+
+The Spark Vaults Administered Agent's roles are:
+
+- Admin: X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`).
+- Actors: ALM Relayer Multisig (`0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB`) and Spark planner hot wallet (`0x062cE42caE04c51D04E77e3D64cc8953a2296FfE`).
+- Revoker: ALM Freezer Multisig (`0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431`).
+- Grantor: PAU Grantor Multisig (`0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514`).
+
+###### A.6.1.1.1.3.5.4.3.2.3 - Diamond PAU Controller Functions [Core]  <!-- UUID: 1efba74a-7611-4aed-a37d-02f205c034ef -->
+
+The Facets used by the Spark Savings USDC Diamond PAU on X Layer are specified in the documents herein. The Controller obtains these integrations from the X Layer Spark Beacon.
+
+###### A.6.1.1.1.3.5.4.3.2.3.1 - Spark Vault Facet [Core]  <!-- UUID: 2b59c476-d71b-4f28-8b87-39f7adcda20f -->
+
+The Spark Savings USDC Diamond PAU uses the Spark Vault Facet (`SPARK_VAULT_FACET`) to take USDC from the Spark Savings USDC vault. Its address on X Layer is `0x3a35fF0B4D6375f8F3692562d378C1e5Ed482053`.
+
+###### A.6.1.1.1.3.5.4.3.2.3.2 - Transfer Asset Facet [Core]  <!-- UUID: 3d10ea23-8416-4c72-bed6-5b478c113fdc -->
+
+The Spark Savings USDC Diamond PAU uses the Transfer Asset Facet (`TRANSFER_ASSET_FACET`) to transfer USDC from its ALM Proxy to the Spark Savings USDC vault. Its address on X Layer is `0xF0830c3B800a36ff3F3E9229e0443CD5b7779e0D`.
+
+###### A.6.1.1.1.3.5.4.3.2.3.3 - CCTP Facet [Core]  <!-- UUID: 2638f9c2-9210-49da-a392-2b16845a9776 -->
+
+The Spark Savings USDC Diamond PAU uses the CCTP Facet (`CCTP_FACET`) to bridge USDC cross-chain through Circle's Cross-Chain Transfer Protocol (CCTP). Its address on X Layer is `0x4a966353B421dF6ddd08E432A1E55B884Cb92D4E`.
+
+###### A.6.1.1.1.3.5.4.3.2.4 - Rate Limit IDs [Core]  <!-- UUID: 8ecd0278-daff-4211-96d7-b3d75bfe7c0c -->
+
+The rate limit IDs for the X Layer Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.3.2.4.1 - Aggregate CCTP Rate Limit ID [Core]  <!-- UUID: 98fd447a-708a-480f-a65a-05ed6e30694f -->
+
+The Aggregate CCTP RateLimitID (`cctp_toCCTPRateLimitKey()`) is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+
+###### A.6.1.1.1.3.5.4.3.2.4.2 - CCTP To Ethereum Rate Limit ID [Core]  <!-- UUID: 6708cadd-2db2-4bfe-940d-d5252a21af78 -->
+
+The CCTP To Ethereum RateLimitID (`cctp_getToDomainRateLimitKey(0)`, Circle domain 0) is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
+
+###### A.6.1.1.1.3.5.4.3.2.5 - Rate Limits [Core]  <!-- UUID: 57065b61-1c35-48c8-87ca-827dc58766fe -->
+
+The rate limits for the X Layer Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.3.2.5.1 - Aggregate CCTP Limit [Core]  <!-- UUID: d2dca2b3-2ba7-4ee5-b47c-ca7ccb1bfd66 -->
+
+The aggregate CCTP limit is specified in the document herein.
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.3.2.5.2 - CCTP To Ethereum Limit [Core]  <!-- UUID: 7a3d8df1-e3b1-4a4b-9e7b-afd3d1f1b9c6 -->
+
+The maximum amount of USDC that can be bridged from the X Layer Spark Savings USDC Diamond PAU ALM Proxy to the Ethereum Spark Savings USDC Diamond PAU ALM Proxy through CCTP v2 is specified in the document herein.
+
+- `maxAmount`: 10,000,000 USDC
+- `slope`: 250,000,000 USDC per day
+
+###### A.6.1.1.1.3.5.4.3.2.6 - Operational Configuration [Core]  <!-- UUID: 9e27ffb6-3b4c-418c-a552-1b22437d9069 -->
+
+The documents herein specify the CCTP route and monitoring of the X Layer Spark Savings USDC Diamond PAU.
+
+###### A.6.1.1.1.3.5.4.3.2.6.1 - CCTP Domain Parameters [Core]  <!-- UUID: 3b4fbda9-2255-4698-92a4-c4f59b1e80c7 -->
+
+The CCTP domain parameters for transfers from the X Layer Spark Savings USDC Diamond PAU to Ethereum are:
+
+- Destination domain: `0` (Ethereum).
+- Mint recipient: Ethereum Spark Savings USDC Diamond PAU ALM Proxy (`0x8D719A830b00e5571db00D173505CD56c0Ec224a`), encoded as `bytes32(uint256(uint160(recipient)))`.
+- Both fee caps: `0`.
+
+###### A.6.1.1.1.3.5.4.3.2.6.2 - Monitoring [Core]  <!-- UUID: fbf191f9-45e7-4a36-bd2f-46af33f33bfb -->
+
+Phoenix Labs monitors takes, transfers, CCTP transfers and role changes on the Diamond PAU, Spark Vaults Administered Agent and Spark Savings USDC vault. CCTP transfers to Ethereum are checked to confirm receipt by the Ethereum Spark Savings USDC Diamond PAU ALM Proxy.
+
+###### A.6.1.1.1.3.5.4.3.2.7 - Emergency Protocol [Core]  <!-- UUID: 578fee55-4a4b-4323-b529-8c10140990c2 -->
+
+A revoker may call `removeActor(actor)` on the Spark Vaults Administered Agent without a spell or delay. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both. Removing all actors stops Diamond PAU operations through the Spark Vaults Administered Agent.
 
 ### A.6.1.1.1.3.6 - Strategic Investments [Core]  <!-- UUID: a05cc5db-64e5-4279-84ed-e93d4aa67c38 -->
 
