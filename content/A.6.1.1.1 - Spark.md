@@ -13908,9 +13908,9 @@ The documents herein define the addresses of the X Layer Spark Savings USDG Diam
 
 `TBD`
 
-###### A.6.1.1.1.3.5.4.3.1.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: f971973d-f6f5-4c5c-834b-29a2699821ee -->
+###### A.6.1.1.1.3.5.4.3.1.1.5 - Spark Vaults Administered Agent Contract [Core]  <!-- UUID: f971973d-f6f5-4c5c-834b-29a2699821ee -->
 
-The AdministeredAgent contract is the Spark Vaults Administered Agent specified in [A.6.1.1.1.3.5.4.3.2.1.5 - Spark Vaults Administered Agent Contract](87bf4ffb-c83b-44fd-838e-07f3c99d2301).
+The Spark Vaults Administered Agent contract is specified in [A.6.1.1.1.3.5.4.3.2.1.5 - Spark Vaults Administered Agent Contract](87bf4ffb-c83b-44fd-838e-07f3c99d2301).
 
 ###### A.6.1.1.1.3.5.4.3.1.1.6 - Spark Beacon Contract [Core]  <!-- UUID: 92751643-f020-472d-9bb5-4c86f3bd103a -->
 
@@ -13922,11 +13922,11 @@ The documents herein define the X Layer Spark Savings USDG Diamond PAU roles and
 
 ###### A.6.1.1.1.3.5.4.3.1.2.1 - Diamond PAU Roles [Core]  <!-- UUID: c9c9e9f2-e51a-4c8c-93a5-a7f4dca30d9d -->
 
-The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The spUSDC PAU Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls` and `SETTER_ROLE` on spUSDG. The ALM Proxy holds `TAKER_ROLE` on spUSDG.
+The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The Spark Vaults Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls` and `SETTER_ROLE` on spUSDG. The ALM Proxy holds `TAKER_ROLE` on spUSDG.
 
-###### A.6.1.1.1.3.5.4.3.1.2.2 - AdministeredAgent Roles [Core]  <!-- UUID: 7a76a0bf-7378-4d9b-b203-2a101467cf69 -->
+###### A.6.1.1.1.3.5.4.3.1.2.2 - Spark Vaults Administered Agent Roles [Core]  <!-- UUID: 7a76a0bf-7378-4d9b-b203-2a101467cf69 -->
 
-The spUSDC PAU Administered Agent's roles are specified in [A.6.1.1.1.3.5.4.3.2.2.2 - Spark Vaults Administered Agent Roles](d861d062-aa11-4325-a73b-8470224d4b4b).
+The Spark Vaults Administered Agent's roles are specified in [A.6.1.1.1.3.5.4.3.2.2.2 - Spark Vaults Administered Agent Roles](d861d062-aa11-4325-a73b-8470224d4b4b).
 
 ###### A.6.1.1.1.3.5.4.3.1.3 - Diamond PAU Controller Functions [Core]  <!-- UUID: cd1704ad-17c0-47e2-871b-e991544d281f -->
 
@@ -13950,7 +13950,7 @@ The Spark Savings USDG Diamond PAU holds X Layer USDG only. USDG moves only betw
 
 ###### A.6.1.1.1.3.5.4.3.1.5 - Emergency Protocol [Core]  <!-- UUID: ee7a68b6-3d16-4def-9cf9-e33ea6377783 -->
 
-A revoker may call `removeActor(actor)` on the spUSDC PAU Administered Agent. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both.
+A revoker may call `removeActor(actor)` on the Spark Vaults Administered Agent. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both.
 
 ###### A.6.1.1.1.3.5.4.3.2 - Spark Savings USDC Diamond PAU [Core]  <!-- UUID: 4fdd5e98-e597-4b65-acbe-e8357d6ccf2c -->
 
