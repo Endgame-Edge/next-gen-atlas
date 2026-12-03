@@ -13910,11 +13910,11 @@ The documents herein define the addresses of the X Layer Spark Savings USDG Diam
 
 ###### A.6.1.1.1.3.5.4.3.1.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: f971973d-f6f5-4c5c-834b-29a2699821ee -->
 
-`0x79b4055Eda153f739B5EA63C9B647c1a095059f5`
+The AdministeredAgent contract is the Spark Vaults Administered Agent specified in [A.6.1.1.1.3.5.4.3.2.1.5 - Spark Vaults Administered Agent Contract](87bf4ffb-c83b-44fd-838e-07f3c99d2301).
 
 ###### A.6.1.1.1.3.5.4.3.1.1.6 - Spark Beacon Contract [Core]  <!-- UUID: 92751643-f020-472d-9bb5-4c86f3bd103a -->
 
-`0x5612697F3F8c393A860ac0C9cf5b315c248cB0a0`
+The Spark Beacon contract is specified in [A.6.1.1.1.3.5.4.3.2.1.6 - Spark Beacon Contract](f89ac5db-4f2a-4bac-ba1f-d90766f32ada).
 
 ###### A.6.1.1.1.3.5.4.3.1.2 - Roles and Permissions [Core]  <!-- UUID: 9102e2ff-f035-44d9-9207-4b9485c86431 -->
 
@@ -13926,12 +13926,7 @@ The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the
 
 ###### A.6.1.1.1.3.5.4.3.1.2.2 - AdministeredAgent Roles [Core]  <!-- UUID: 7a76a0bf-7378-4d9b-b203-2a101467cf69 -->
 
-The spUSDC PAU Administered Agent's roles are:
-
-- Admin: X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`).
-- Actors: Spark planner hot wallet (`0x062cE42caE04c51D04E77e3D64cc8953a2296FfE`) and ALM Relayer Multisig (`0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB`).
-- Revoker: ALM Freezer Multisig (`0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431`).
-- Grantor: PAU Grantor Multisig (`0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514`).
+The spUSDC PAU Administered Agent's roles are specified in [A.6.1.1.1.3.5.4.3.2.2.2 - Spark Vaults Administered Agent Roles](d861d062-aa11-4325-a73b-8470224d4b4b).
 
 ###### A.6.1.1.1.3.5.4.3.1.3 - Diamond PAU Controller Functions [Core]  <!-- UUID: cd1704ad-17c0-47e2-871b-e991544d281f -->
 
