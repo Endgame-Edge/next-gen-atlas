@@ -4954,6 +4954,20 @@ The Owner role is held by Spark through its SubProxy at `0x3300f198988e4C9C63F75
 
 Timelock: 240 hours (10 days)
 
+###### A.6.1.1.1.2.6.1.3.1.3.1.4.3 - Market Exposure [Core]  <!-- UUID: 506ca5e4-3be6-4364-b07a-92d24be33e2d -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.1.4.3.1 - cbBTC/USDC 86% LLTV Pool [Core]  <!-- UUID: 3a867cfc-5e01-470e-b862-7c13035aa7a4 -->
+
+- Pool ID: 0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64
+- Supply cap: 500,000,000
+
+###### A.6.1.1.1.2.6.1.3.1.3.1.4.3.2 - wstETH/USDC 86% LLTV Pool [Core]  <!-- UUID: 1947cc33-5a4b-406b-9c11-c036bb5b63d9 -->
+
+- Pool ID: 0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc
+- Supply cap: 500,000,000
+
 ###### A.6.1.1.1.2.6.1.3.1.3.2 - Ethereum Mainnet - Spark Blue Chip USDT Vault Instance Configuration Document [Core]  <!-- UUID: 2019122c-c16d-4132-ae08-8416c3f83b23 -->
 
 The documents herein contain the Instance Configuration Document for the Spark Blue Chip USDT Vault Instance.
