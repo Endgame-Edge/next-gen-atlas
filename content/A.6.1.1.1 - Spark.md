@@ -5070,6 +5070,34 @@ The Owner role is held by Spark through its SubProxy at `0x3300f198988e4C9C63F75
 
 Timelock: 240 hours (10 days), except for `setIsAllocator` and `setForceDeallocatePenalty`, which have a timelock of 0 hours (no delay).
 
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3 - Market Exposure [Core]  <!-- UUID: c8cd8a97-5fd9-4696-a76a-aee2d11957f8 -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.1 - sUSDS/USDT 96.5% LLTV Pool [Core]  <!-- UUID: d8634872-ec1c-4276-b230-28e08a4b568c -->
+
+- Pool ID: 0x3274643db77a064abd3bc851de77556a4ad2e2f502f4f0c80845fa8f909ecf0b
+- Absolute cap: Unlimited
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.2 - wstETH/USDT 86% LLTV Pool [Core]  <!-- UUID: 9cb7729a-8526-4c34-87e3-7ee40dc0e7db -->
+
+- Pool ID: 0xe7e9694b754c4d4f7e21faf7223f6fa71abaeb10296a4c43a54a7977149687d2
+- Absolute cap: 250 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.3 - WBTC/USDT 86% LLTV Pool [Core]  <!-- UUID: 09b536ad-2504-49de-9aea-2cf6cd1592d5 -->
+
+- Pool ID: 0xa921ef34e2fc7a27ccc50ae7e4b154e16c9799d3387076c421423ef52ac4df99
+- Absolute cap: 100 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.4 - cbBTC/USDT 86% LLTV Pool [Core]  <!-- UUID: 529014d1-80ca-4c3b-bc2e-d9bbe2f851ec -->
+
+- Pool ID: 0x45671fb8d5dea1c4fbca0b8548ad742f6643300eeb8dbd34ad64a658b2b05bca
+- Absolute cap: 250 million
+- Relative cap: 100%
+
 ###### A.6.1.1.1.2.6.1.3.1.3.3 - Ethereum Mainnet - Sentora RLUSD Morpho Vault V2 Instance Configuration Document [Core]  <!-- UUID: 111e9f8c-170b-4373-827a-68f3277cacf1 -->
 
 The documents herein contain the Instance Configuration Document for the Sentora RLUSD Morpho Vault V2 Instance.
