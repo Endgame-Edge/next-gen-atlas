@@ -1462,9 +1462,9 @@ This Instance's associated Instance Configuration Document is located at [A.6.1.
 
 The X Layer Instances Directory of the Morpho Protocol with `Active` Status are stored herein.
 
-###### A.6.1.1.1.2.6.1.1.2.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document Location [Core]  <!-- UUID: 67242c77-3b60-4e49-8251-8aa941363033 -->
+###### A.6.1.1.1.2.6.1.1.2.5.2.1 - X Layer - Spark Blue Chip USDC Vault Instance Configuration Document Location [Core]  <!-- UUID: 67242c77-3b60-4e49-8251-8aa941363033 -->
 
-This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document](589bf64d-ace2-4b42-b399-75d52dd31099).
+This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark Blue Chip USDC Vault Instance Configuration Document](589bf64d-ace2-4b42-b399-75d52dd31099).
 
 ###### A.6.1.1.1.2.6.1.1.3 - Completed Instances Directory [Core]  <!-- UUID: 1df4d054-4443-4c64-b34b-c9fce456276b -->
 
@@ -7817,9 +7817,9 @@ The transfer rate limit parameter is:
 
 The X Layer Instances of the Morpho Protocol with `Active` Status are stored herein.
 
-###### A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document [Core]  <!-- UUID: 589bf64d-ace2-4b42-b399-75d52dd31099 -->
+###### A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark Blue Chip USDC Vault Instance Configuration Document [Core]  <!-- UUID: 589bf64d-ace2-4b42-b399-75d52dd31099 -->
 
-The documents herein contain the Instance Configuration Document for the Spark-curated Morpho USDC Vault Instance.
+The documents herein contain the Instance Configuration Document for the Spark Blue Chip USDC Vault Instance.
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.1 - RRC Framework Full Implementation [Core]  <!-- UUID: 6a0a4394-a03b-4288-90a2-b5dfc9bfad56 -->
 
@@ -7827,7 +7827,7 @@ The documents herein contain the Instance Configuration Document for the Spark-c
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.2 - Parameters [Core]  <!-- UUID: c634e41a-784a-4693-91df-4d87407c05a2 -->
 
-The documents herein define the parameters of the Spark-curated Morpho USDC Vault Instance of the Allocation System Primitive.
+The documents herein define the parameters of the Spark Blue Chip USDC Vault Instance of the Allocation System Primitive.
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.2.1 - Instance Identifiers [Core]  <!-- UUID: c486be64-981c-4ab8-8cae-90dfa81d1434 -->
 
@@ -7984,6 +7984,28 @@ The following functions have a timelock delay of 0 hours (no delay):
 Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 USDC:
 
 - `setMaxExchangeRate(MORPHO_VAULT_USDC, 1e18, 3e6)`
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4 - Market Exposure [Core]  <!-- UUID: 785c4905-ad33-4709-bb47-f70345bcf9e7 -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4.1 - spUSDC/USDC 96.5% LLTV Pool [Core]  <!-- UUID: 2f9b4782-767c-4138-9f33-8dc75972400c -->
+
+- Pool ID: 0xcae5fa2ca2120afae0d7c509932289b2f7cee74d5f5ff038e5774a2fe23d2727
+- Absolute cap: 100 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4.2 - xBTC/USDC 86% LLTV Pool [Core]  <!-- UUID: 523c7a34-d479-46af-943f-18b9cb95a98d -->
+
+- Pool ID: 0xe84aeeff81816c52935ccd94da8b4c9b517fda33862d41e39a8180ee21f68cf8
+- Absolute cap: 10 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4.3 - spUSDG/USDC 94.5% LLTV Pool [Core]  <!-- UUID: 07475ddf-9f99-4566-aaa1-018363f3e048 -->
+
+- Pool ID: 0x723cf10b2c942b1ec28a15d7d706c0caf4edb3a8e7f6d3e85c5ec99ce13ba7f9
+- Absolute cap: 100 million
+- Relative cap: 100%
 
 ##### A.6.1.1.1.2.6.1.4 - Completed Instances [Core]  <!-- UUID: ed8c3394-ee05-496c-8dd6-4d5275d2ed1f -->
 
