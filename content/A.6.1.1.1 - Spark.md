@@ -1462,9 +1462,9 @@ This Instance's associated Instance Configuration Document is located at [A.6.1.
 
 The X Layer Instances Directory of the Morpho Protocol with `Active` Status are stored herein.
 
-###### A.6.1.1.1.2.6.1.1.2.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document Location [Core]  <!-- UUID: 67242c77-3b60-4e49-8251-8aa941363033 -->
+###### A.6.1.1.1.2.6.1.1.2.5.2.1 - X Layer - Spark Blue Chip USDC Vault Instance Configuration Document Location [Core]  <!-- UUID: 67242c77-3b60-4e49-8251-8aa941363033 -->
 
-This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document](589bf64d-ace2-4b42-b399-75d52dd31099).
+This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark Blue Chip USDC Vault Instance Configuration Document](589bf64d-ace2-4b42-b399-75d52dd31099).
 
 ###### A.6.1.1.1.2.6.1.1.3 - Completed Instances Directory [Core]  <!-- UUID: 1df4d054-4443-4c64-b34b-c9fce456276b -->
 
@@ -4954,6 +4954,20 @@ The Owner role is held by Spark through its SubProxy at `0x3300f198988e4C9C63F75
 
 Timelock: 240 hours (10 days)
 
+###### A.6.1.1.1.2.6.1.3.1.3.1.4.3 - Market Exposure [Core]  <!-- UUID: 506ca5e4-3be6-4364-b07a-92d24be33e2d -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.1.4.3.1 - cbBTC/USDC 86% LLTV Pool [Core]  <!-- UUID: 3a867cfc-5e01-470e-b862-7c13035aa7a4 -->
+
+- Pool ID: 0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64
+- Supply cap: 500,000,000
+
+###### A.6.1.1.1.2.6.1.3.1.3.1.4.3.2 - wstETH/USDC 86% LLTV Pool [Core]  <!-- UUID: 1947cc33-5a4b-406b-9c11-c036bb5b63d9 -->
+
+- Pool ID: 0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc
+- Supply cap: 500,000,000
+
 ###### A.6.1.1.1.2.6.1.3.1.3.2 - Ethereum Mainnet - Spark Blue Chip USDT Vault Instance Configuration Document [Core]  <!-- UUID: 2019122c-c16d-4132-ae08-8416c3f83b23 -->
 
 The documents herein contain the Instance Configuration Document for the Spark Blue Chip USDT Vault Instance.
@@ -5069,6 +5083,34 @@ The Owner role is held by Spark through its SubProxy at `0x3300f198988e4C9C63F75
 ###### A.6.1.1.1.2.6.1.3.1.3.2.4.2 - Timelock [Core]  <!-- UUID: f44940e3-fda2-444c-a2ae-bd91d00b411c -->
 
 Timelock: 240 hours (10 days), except for `setIsAllocator` and `setForceDeallocatePenalty`, which have a timelock of 0 hours (no delay).
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3 - Market Exposure [Core]  <!-- UUID: c8cd8a97-5fd9-4696-a76a-aee2d11957f8 -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.1 - sUSDS/USDT 96.5% LLTV Pool [Core]  <!-- UUID: d8634872-ec1c-4276-b230-28e08a4b568c -->
+
+- Pool ID: 0x3274643db77a064abd3bc851de77556a4ad2e2f502f4f0c80845fa8f909ecf0b
+- Absolute cap: Unlimited
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.2 - wstETH/USDT 86% LLTV Pool [Core]  <!-- UUID: 9cb7729a-8526-4c34-87e3-7ee40dc0e7db -->
+
+- Pool ID: 0xe7e9694b754c4d4f7e21faf7223f6fa71abaeb10296a4c43a54a7977149687d2
+- Absolute cap: 250 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.3 - WBTC/USDT 86% LLTV Pool [Core]  <!-- UUID: 09b536ad-2504-49de-9aea-2cf6cd1592d5 -->
+
+- Pool ID: 0xa921ef34e2fc7a27ccc50ae7e4b154e16c9799d3387076c421423ef52ac4df99
+- Absolute cap: 100 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.2.4.3.4 - cbBTC/USDT 86% LLTV Pool [Core]  <!-- UUID: 529014d1-80ca-4c3b-bc2e-d9bbe2f851ec -->
+
+- Pool ID: 0x45671fb8d5dea1c4fbca0b8548ad742f6643300eeb8dbd34ad64a658b2b05bca
+- Absolute cap: 250 million
+- Relative cap: 100%
 
 ###### A.6.1.1.1.2.6.1.3.1.3.3 - Ethereum Mainnet - Sentora RLUSD Morpho Vault V2 Instance Configuration Document [Core]  <!-- UUID: 111e9f8c-170b-4373-827a-68f3277cacf1 -->
 
@@ -7153,10 +7195,10 @@ The documents herein contains exposure details for this Instance
 - Pool ID: 0x8793cf302b8ffd655ab97bd1c695dbd967807e8367a65cb2f4edaf1380ba1bda
 - Supply cap: 1,000,000,000
 
-###### A.6.1.1.1.2.6.1.3.2.1.1.4.1.2 - cbETH/USDC 86% LLTV Pool [Core]  <!-- UUID: e9a7720b-27a4-4ec2-8c2c-ce46625369fd -->
+###### A.6.1.1.1.2.6.1.3.2.1.1.4.1.2 - cbBTC/USDC 86% LLTV Pool [Core]  <!-- UUID: e9a7720b-27a4-4ec2-8c2c-ce46625369fd -->
 
-- Pool ID: 0x1c21c59df9db44bf6f645d854ee710a8ca17b479451447e9f56758aee10a2fad
-- Supply cap: 50,000,000
+- Pool ID: 0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836
+- Supply cap: 1,000,000,000
 
 ###### A.6.1.1.1.2.6.1.3.2.1.1.4.2 - Contract Addresses [Core]  <!-- UUID: 38936f4a-42da-4d27-a7ef-65ae9b104a7a -->
 
@@ -7817,9 +7859,9 @@ The transfer rate limit parameter is:
 
 The X Layer Instances of the Morpho Protocol with `Active` Status are stored herein.
 
-###### A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document [Core]  <!-- UUID: 589bf64d-ace2-4b42-b399-75d52dd31099 -->
+###### A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark Blue Chip USDC Vault Instance Configuration Document [Core]  <!-- UUID: 589bf64d-ace2-4b42-b399-75d52dd31099 -->
 
-The documents herein contain the Instance Configuration Document for the Spark-curated Morpho USDC Vault Instance.
+The documents herein contain the Instance Configuration Document for the Spark Blue Chip USDC Vault Instance.
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.1 - RRC Framework Full Implementation [Core]  <!-- UUID: 6a0a4394-a03b-4288-90a2-b5dfc9bfad56 -->
 
@@ -7827,7 +7869,7 @@ The documents herein contain the Instance Configuration Document for the Spark-c
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.2 - Parameters [Core]  <!-- UUID: c634e41a-784a-4693-91df-4d87407c05a2 -->
 
-The documents herein define the parameters of the Spark-curated Morpho USDC Vault Instance of the Allocation System Primitive.
+The documents herein define the parameters of the Spark Blue Chip USDC Vault Instance of the Allocation System Primitive.
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.2.1 - Instance Identifiers [Core]  <!-- UUID: c486be64-981c-4ab8-8cae-90dfa81d1434 -->
 
@@ -7984,6 +8026,28 @@ The following functions have a timelock delay of 0 hours (no delay):
 Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 USDC:
 
 - `setMaxExchangeRate(MORPHO_VAULT_USDC, 1e18, 3e6)`
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4 - Market Exposure [Core]  <!-- UUID: 785c4905-ad33-4709-bb47-f70345bcf9e7 -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4.1 - spUSDC/USDC 96.5% LLTV Pool [Core]  <!-- UUID: 2f9b4782-767c-4138-9f33-8dc75972400c -->
+
+- Pool ID: 0xcae5fa2ca2120afae0d7c509932289b2f7cee74d5f5ff038e5774a2fe23d2727
+- Absolute cap: 100 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4.2 - xBTC/USDC 86% LLTV Pool [Core]  <!-- UUID: 523c7a34-d479-46af-943f-18b9cb95a98d -->
+
+- Pool ID: 0xe84aeeff81816c52935ccd94da8b4c9b517fda33862d41e39a8180ee21f68cf8
+- Absolute cap: 10 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.4.3 - spUSDG/USDC 94.5% LLTV Pool [Core]  <!-- UUID: 07475ddf-9f99-4566-aaa1-018363f3e048 -->
+
+- Pool ID: 0x723cf10b2c942b1ec28a15d7d706c0caf4edb3a8e7f6d3e85c5ec99ce13ba7f9
+- Absolute cap: 100 million
+- Relative cap: 100%
 
 ##### A.6.1.1.1.2.6.1.4 - Completed Instances [Core]  <!-- UUID: ed8c3394-ee05-496c-8dd6-4d5275d2ed1f -->
 
